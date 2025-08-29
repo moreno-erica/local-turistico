@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #29292E;
+}
+
+main{
+    padding: 24px;
+}
+
+
+#page{
+    box-sizing: border-box;
+    background-color: #F5F4F0;
+    padding: 24px;
+    width: 1280px;
+    margin: 4% auto;
+}
+
+section{
+    align-items: center;
+    width: 1120px;
+    margin-left: 30px;
+}
+
+/* #busan{
+    height: 860px;
+} */
+
+img{
+    border-radius: 28px;
+    margin: 16px;
+}
+
+
+.intro{
+    font-size: 16px;
+    color: #E1624F;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: 'Open Sans', sans-serif;
+    height: 22px;
+}
+
+h1{
+    font-size: 48px;
+    text-shadow: 0px 4px 4px rgb(0, 0, 0, 0.5);
+    margin-bottom: 40px;
+}
+
+#busan-intro{
+    font-style: italic;
+    text-align: center;
+    margin-bottom: 150px;
+    height: 44px;
+}
+
+hr{
+    margin: 64px;
+ }
+
+h2{
+    font-size: 40px;
+    height: 44px;
+}
+ p{
+    height: 88px;
+ }
+
+ ul{
+    padding-left: 24px;
+ }
+
+ li{
+    color: #0C51A7;
+ }
+
+ #casais{
+    color: #591B98;
+ }
+
+ #familia{
+    color: #E5245E;
+ }
+
+ #orcamento{
+    color: #E95E10;
+ }
+
+ footer{
+    text-align: center;
+ }
